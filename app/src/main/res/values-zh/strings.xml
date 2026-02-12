@@ -1,0 +1,32 @@
+﻿<resources>
+    <string name="app_name">单位转换器</string>
+    <string name="title_home">转换器</string>
+    <string name="title_length_converter">长度转换</string>
+    <string name="title_area_converter">面积转换</string>
+    <string name="title_volume_converter">体积转换</string>
+    <string name="title_temperature_converter">温度转换</string>
+    <string name="title_weight_converter">重量转换</string>
+    <string name="title_time_converter">时间转换</string>
+    <string name="title_speed_converter">速度转换</string>
+    <string name="title_data_converter">数据单位转换</string>
+
+    <string name="label_input_value">输入数值</string>
+    <string name="label_input_unit">输入单位</string>
+    <string name="label_target_unit">目标单位</string>
+    <string name="label_result">转换结果</string>
+
+    <string name="result_placeholder">--</string>
+    <string name="result_format">%1$s %2$s</string>
+
+    <string name="action_back">返回</string>
+    <string name="action_swap">切换</string>
+
+    <string name="converter_length">长度</string>
+    <string name="converter_area">面积</string>
+    <string name="converter_volume">体积</string>
+    <string name="converter_temperature">温度</string>
+    <string name="converter_weight">重量</string>
+    <string name="converter_time">时间</string>
+    <string name="converter_speed">速度</string>
+    <string name="converter_data">数据单位</string>
+</resources>

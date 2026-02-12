@@ -1,0 +1,32 @@
+﻿<resources>
+    <string name="app_name">Convertisseur d\'unités</string>
+    <string name="title_home">Convertisseur</string>
+    <string name="title_length_converter">Convertisseur de longueurs</string>
+    <string name="title_area_converter">Convertisseur de surfaces</string>
+    <string name="title_volume_converter">Convertisseur de volumes</string>
+    <string name="title_temperature_converter">Convertisseur de températures</string>
+    <string name="title_weight_converter">Convertisseur de poids</string>
+    <string name="title_time_converter">Convertisseur de temps</string>
+    <string name="title_speed_converter">Convertisseur de vitesses</string>
+    <string name="title_data_converter">Convertisseur de données</string>
+
+    <string name="label_input_value">Valeur saisie</string>
+    <string name="label_input_unit">Unité source</string>
+    <string name="label_target_unit">Unité cible</string>
+    <string name="label_result">Résultat</string>
+
+    <string name="result_placeholder">--</string>
+    <string name="result_format">%1$s %2$s</string>
+
+    <string name="action_back">Retour</string>
+    <string name="action_swap">Permuter</string>
+
+    <string name="converter_length">Longueur</string>
+    <string name="converter_area">Surface</string>
+    <string name="converter_volume">Volume</string>
+    <string name="converter_temperature">Température</string>
+    <string name="converter_weight">Poids</string>
+    <string name="converter_time">Temps</string>
+    <string name="converter_speed">Vitesse</string>
+    <string name="converter_data">Données</string>
+</resources>
